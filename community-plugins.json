@@ -18445,3 +18445,10 @@
     "repo": "obsidianmd/obsidian-maps"
   }
 ]
+{
+  "id": "audioset",
+  "name": "AudioSet",
+  "author": "Andres Ibarburu",
+  "repo": "Mowglithecat/audioset",
+  "description": "Flexible audio player with speed, volume, start, stop, and loop options — ideal for musicians and transcribers."
+}
